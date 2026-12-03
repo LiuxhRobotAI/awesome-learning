@@ -71,6 +71,7 @@ A list of topics of interest. This list includes some very useful and recommende
 
 - [Awesome robotics](https://github.com/Kiloreux/awesome-robotics#readme)
   - [Awesome robotics libraries](https://github.com/jslee02/awesome-robotics-libraries)
+- [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai) - Curated links to simulators, datasets, benchmarks, and hardware for embodied AI and robot learning.
 - [Localization]() 
   - [SLAM](https://github.com/changh95/visual-slam-roadmap) - Roadmap for SLAM beginner.
     - [SLAM arts](https://github.com/autodriving-heart/Awesome-SLAM) - A summary of SLAM, including basic theories and practical examples and visual, lidar SLAM.
